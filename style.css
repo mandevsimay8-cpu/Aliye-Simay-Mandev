@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FFD6E7; /* başlangıç pastel */
+  transition: background-color 1s ease; /* yumuşak geçiş */
+  position: relative;
+}
+
+video {
+  width: 100%;
+  height: auto;
+  max-height: 100vh;
+  border: 3px solid #fff;
+  position: absolute;
+  opacity: 0;
+  transition: opacity 1s ease; /* yumuşak fade */
+}
+
+video.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+#info {
+  position: absolute;
+  bottom: 20px;       /* hep altta */
+  width: 100%;
+  text-align: center;
+  font-size: 20px;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+  z-index: 9999;      /* her zaman en üstte */
+  pointer-events: none; /* videoya tıklamayı engellemez */
+}
